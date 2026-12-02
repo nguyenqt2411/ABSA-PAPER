@@ -1,0 +1,10 @@
+# Bước 0, 1, 4, 5, 6 (chạy trên máy cá nhân)
+pandas
+numpy
+scikit-learn
+statsmodels
+lightgbm
+matplotlib
+tabulate
+# Bước 2, 3 (chạy trên Kaggle GPU; notebook tự cài)
+# transformers, accelerate, bitsandbytes
